@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio showcasing web development skills, projects, and academic work.">
+  <meta name="theme-color" content="#101827">
+  <title>Dinajane Lacerna | Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Dinajane Lacerna home"><span class="brand-mark">DL</span><span>Dinajane Lacerna<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">☼</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+        <h1>Hi, I'm <span class="gradient-text">Dina Jane.</span></h1>
+        <p class="hero-description">A Bachelor of Science in Information Technology student at West Visayas State University – Lambunao Campus, interested in building practical, user-friendly digital solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div>
+          <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Dinajane Lacerna"</span>,
+  focus: <span class="code-green">"Web Development"</span>,
+  learning: [
+    <span class="code-green">"JavaScript"</span>,
+    <span class="code-green">"PHP"</span>,
+    <span class="code-green">"MySQL"</span>
+  ],
+  build: () <span class="code-purple">=&gt;</span> <span class="code-green">"Something useful"</span>
+};</code></pre>
+          <div class="code-footer"><span class="pulse"></span> Always learning, always building</div>
+        </div>
+        <span class="floating-chip chip-html">HTML5</span>
+        <span class="floating-chip chip-css">CSS3</span>
+        <span class="floating-chip chip-js">JS</span>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">↓</a>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container profile-layout">
+        <div class="profile-portrait">
+          <div class="profile-image-frame">
+            <img src="DIN.jpg" alt="Portrait of Dinajane Lacerna">
+          </div>
+          <span class="profile-caption">IT STUDENT · CLASS OF 4-B</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>A little about <span class="gradient-text">my journey.</span></h2>
+          <h3 class="profile-name">DINAJANE LACERNA</h3>
+          <div class="profile-credentials">
+            <span>Bachelor of Science in Information Technology (BSIT)</span>
+            <span>Section 4-B</span>
+            <span>22 years old</span>
+          </div>
+          <div class="personal-details" aria-label="Personal information">
+            <div class="personal-detail">
+              <span class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M7.5 3.5v3M16.5 3.5v3M3.5 9.5h17M8 13h.01M12 13h.01M16 13h.01M8 16.5h.01M12 16.5h.01"></path></svg>
+              </span>
+              <span><small>Birthday</small><strong>August 4, 2004</strong></span>
+            </div>
+            <div class="personal-detail">
+              <span class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7.2 3.5h3l1.5 4-2 1.7a15 15 0 0 0 5.1 5.1l1.7-2 4 1.5v3c0 1.1-.9 2-2 2A15.5 15.5 0 0 1 5.2 5.5c0-1.1.9-2 2-2Z"></path></svg>
+              </span>
+              <span><small>Contact number</small><a href="tel:+639569147597">09569147597</a></span>
+            </div>
+          </div>
+          <a class="button button-primary facebook-button" href="https://www.facebook.com/DiNaJaNEee" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8h3.4Z"></path></svg>
+            Visit my Facebook <span aria-hidden="true">↗</span>
+          </a>
+          <p class="lead">I am a student developer who enjoys turning ideas and real-world needs into organized, accessible web applications.</p>
+          <p>As part of my academic journey at West Visayas State University – Lambunao Campus, I have worked on projects that strengthened my skills in front-end development, database management, and system design. I value clean layouts, thoughtful user experiences, and code that is easy to understand and maintain.</p>
+          <p>My goal is to continue growing as a developer, contribute to meaningful projects, and create technology that helps people and communities.</p>
+          <div class="quick-facts">
+            <div><strong>WVSU–LC</strong><span>Campus</span></div>
+            <div><strong>CIT 240</strong><span>Open Source Programming</span></div>
+            <div><strong>Web</strong><span>Development focus</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / TOOLKIT</p><h2>Technical <span class="gradient-text">skills.</span></h2></div>
+        <p class="section-intro">Technologies and tools I use in coursework and project development.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card skill-card-front">
+          <div class="skill-card-header">
+            <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+            <div>
+              <p class="skill-label">User-facing applications</p>
+              <h3>Front-End Development</h3>
+            </div>
+          </div>
+          <ul class="skill-list">
+            <li><span>HTML5</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>CSS3</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>JavaScript</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>Responsive Web Design</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>UI/UX Design</span><span class="skill-status" aria-hidden="true"></span></li>
+          </ul>
+        </article>
+        <article class="skill-card skill-card-back">
+          <div class="skill-card-header">
+            <div class="skill-icon" aria-hidden="true">DB</div>
+            <div>
+              <p class="skill-label">Data and server systems</p>
+              <h3>Back-End Development</h3>
+            </div>
+          </div>
+          <ul class="skill-list">
+            <li><span>PHP</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>MySQL</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>Database Management</span><span class="skill-status" aria-hidden="true"></span></li>
+            <li><span>Server-Side Programming</span><span class="skill-status" aria-hidden="true"></span></li>
+          </ul>
+        </article>
+        <article class="skill-card skill-card-front">
+          <div class="skill-card-header">
+            <div class="skill-icon" aria-hidden="true">GH</div>
+            <div>
+              <p class="skill-label">Open source projects</p>
+              <h3>View Repositories</h3>
+            </div>
+          </div>
+          <ul class="skill-list repository-list">
+            <li><a href="https://github.com/dindin0404/Personal-Website.git" target="_blank" rel="noopener noreferrer">Personal Website <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/dindin0404/Stitch.git" target="_blank" rel="noopener noreferrer">Stitch <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects I've <span class="gradient-text">worked on.</span></h2></div>
+          <p class="section-intro">A selection of academic and personal work. More projects will be added as I continue learning.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="capstone" aria-pressed="false">Capstone</button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web Development</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-category="capstone web">
+            <div class="project-visual project-visual-purple"><span class="project-number">01</span><div class="mock-window"><div class="mock-bar"></div><div class="mock-content"><b></b><i></i><i></i><div class="mock-row"><span></span><span></span><span></span></div></div></div><span class="visual-label">RHU SYSTEM</span></div>
+            <div class="project-content"><div class="project-meta"><span>CAPSTONE PROJECT</span><span>2026</span></div><h3>Digital Scheduling and Forecasting for Efficient Inventory Management for RHU</h3><p>A web-based system concept for organizing patient appointments and managing medicine and medical-supply inventory, including stock monitoring and demand forecasting.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>CSS</span></div><p class="project-links"><a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">View repository ↗</a></p></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-visual project-visual-blue"><span class="project-number">02</span><div class="browser-art"><div class="browser-top"><i></i><i></i><i></i></div><div class="browser-lines"><b></b><span></span><span></span><span></span></div></div><span class="visual-label">WEATHER APP</span></div>
+            <div class="project-content"><div class="project-meta"><span>WEB DEVELOPMENT</span></div><h3>Weather App</h3><p>A weather application project built with HTML, CSS, and JavaScript.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><p class="project-links"><a class="button button-primary" href="https://github.com/dindin0404/lacernaweatherapp.git" target="_blank" rel="noopener noreferrer">View Repository <span aria-hidden="true">↗</span></a></p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <div><p class="eyebrow">04 / CONTACT</p><h2>Let's connect and <span class="gradient-text">create.</span></h2><p>Have a project idea, opportunity, or question? I'd be happy to hear from you.</p></div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:your.email@example.com">Send me an email ↗</a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand" href="#top"><span class="brand-mark">DL</span><span>Dinajane Lacerna<span class="brand-dot">.</span></span></a><p>Designed & built with HTML, CSS, and JavaScript.</p><p>© <span id="year"></span> Dinajane Lacerna. All rights reserved.</p></div>
+  </footer>
+</body>
+</html>
